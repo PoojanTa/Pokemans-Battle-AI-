@@ -1,0 +1,15 @@
+{
+  "id": "poojankumartandel/pokemon-tcg-alphazero-train",
+  "title": "pokemon-tcg-alphazero-train",
+  "code_file": "alphazero_train.py",
+  "language": "python",
+  "kernel_type": "script",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": ["poojankumartandel/pokemon-tcg-az-train"],
+  "competition_sources": ["pokemon-tcg-ai-battle"],
+  "kernel_sources": [],
+  "model_sources": []
+}
