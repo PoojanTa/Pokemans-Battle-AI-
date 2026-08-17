@@ -1,0 +1,10 @@
+﻿    1 Basic {G} Energy                           t=5 hp=  0 rt=0 et=1 wk=None evo<-None []
+    2 Basic {R} Energy                           t=5 hp=  0 rt=0 et=2 wk=None evo<-None []
+    3 Basic {W} Energy                           t=5 hp=  0 rt=0 et=3 wk=None evo<-None []
+    4 Basic {L} Energy                           t=5 hp=  0 rt=0 et=4 wk=None evo<-None []
+    5 Basic {P} Energy                           t=5 hp=  0 rt=0 et=5 wk=None evo<-None []
+    6 Basic {F} Energy                           t=5 hp=  0 rt=0 et=6 wk=None evo<-None []
+    7 Basic {D} Energy                           t=5 hp=  0 rt=0 et=7 wk=None evo<-None []
+    8 Basic {M} Energy                           t=5 hp=  0 rt=0 et=8 wk=None evo<-None []
+
+(8 cards)

@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AZ / ISMCTS pipeline — 3D preview</title>
+  <style>
+    :root {
+      --bg: #0e1116;
+      --panel: #161b22;
+      --ink: #e6edf3;
+      --muted: #8b949e;
+      --accent: #2f81f7;
+      --ok: #3fb950;
+      --bad: #f85149;
+      --warn: #d29922;
+      --bypass: #484f58;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--ink);
+      min-height: 100vh;
+    }
+    header {
+      padding: 1rem 1.25rem;
+      border-bottom: 1px solid #30363d;
+      background: var(--panel);
+    }
+    header h1 { margin: 0 0 0.35rem; font-size: 1.15rem; font-weight: 600; }
+    header p { margin: 0; color: var(--muted); font-size: 0.85rem; max-width: 70rem; }
+    .scores {
+      display: flex; flex-wrap: wrap; gap: 0.75rem;
+      padding: 0.85rem 1.25rem;
+      border-bottom: 1px solid #30363d;
+    }
+    .score {
+      background: var(--panel);
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 0.55rem 0.85rem;
+      min-width: 9rem;
+    }
+    .score .v { font-size: 1.35rem; font-weight: 700; }
+    .score .l { font-size: 0.72rem; color: var(--muted); }
+    .score.ok .v { color: var(--ok); }
+    .score.bad .v { color: var(--bad); }
+    .score.info .v { color: var(--accent); }
+    .toolbar {
+      display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center;
+      padding: 0.75rem 1.25rem;
+    }
+    button {
+      background: #21262d;
+      color: var(--ink);
+      border: 1px solid #30363d;
+      border-radius: 6px;
+      padding: 0.4rem 0.75rem;
+      cursor: pointer;
+      font-size: 0.85rem;
+    }
+    button.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .stage {
+      perspective: 1100px;
+      padding: 1.5rem 1.25rem 2.5rem;
+      overflow-x: auto;
+    }
+    .floor {
+      position: relative;
+      width: 1180px;
+      height: 420px;
+      margin: 0 auto;
+      transform-style: preserve-3d;
+      transform: rotateX(58deg) rotateZ(-28deg);
+      background:
+        linear-gradient(#1c2128 1px, transparent 1px) 0 0 / 40px 40px,
+        linear-gradient(90deg, #1c2128 1px, transparent 1px) 0 0 / 40px 40px,
+        #12161c;
+      border: 1px solid #30363d;
+    }
+    .node {
+      position: absolute;
+      width: 150px;
+      height: 78px;
+      transform-style: preserve-3d;
+      cursor: pointer;
+      outline: none;
+    }
+    .node .face {
+      position: absolute; inset: 0;
+      background: #21262d;
+      border: 1px solid #484f58;
+      display: flex; flex-direction: column; justify-content: center;
+      padding: 0.45rem 0.55rem;
+      transform: translateZ(18px);
+      box-shadow: 0 0 0 1px #0d1117;
+    }
+    .node .side {
+      position: absolute; left: 0; right: 0; bottom: -16px; height: 16px;
+      background: #161b22;
+      border: 1px solid #30363d;
+      transform-origin: top;
+      transform: rotateX(-90deg);
+    }
+    .node .label { font-size: 0.82rem; font-weight: 600; }
+    .node .sub { font-size: 0.68rem; color: var(--muted); margin-top: 0.15rem; }
+    .node.active .face { border-color: var(--accent); background: #1f3a5f; }
+    .node.live .face { border-color: var(--ok); }
+    .node.bypass .face {
+      border-color: var(--bypass);
+      background: #15191e;
+      opacity: 0.55;
+    }
+    .node.harm .face { border-color: var(--bad); }
+    .node.selected .face {
+      border-color: #fff;
+      outline: 2px solid var(--accent);
+    }
+    .wire {
+      position: absolute;
+      height: 2px;
+      background: var(--accent);
+      transform-origin: left center;
+      opacity: 0.85;
+      pointer-events: none;
+    }
+    .wire.dashed {
+      background: repeating-linear-gradient(
+        90deg, var(--muted) 0 6px, transparent 6px 10px
+      );
+      opacity: 0.55;
+    }
+    .detail {
+      margin: 0 1.25rem 1.5rem;
+      background: var(--panel);
+      border: 1px solid #30363d;
+      border-radius: 8px;
+      padding: 1rem 1.15rem;
+      max-width: 52rem;
+    }
+    .detail h2 { margin: 0 0 0.5rem; font-size: 1rem; }
+    .detail p { margin: 0.35rem 0; font-size: 0.88rem; line-height: 1.45; color: #c9d1d9; }
+    .detail .meta { color: var(--muted); font-size: 0.78rem; }
+    .note {
+      margin: 0 1.25rem 2rem;
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.84em; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>AZ / ISMCTS processing — CSS 3D floor preview</h1>
+    <p>
+      Companion to the Cursor Canvas (preferred). Drag/scroll the floor; click a block.
+      Live path: <strong>Full-AZ net ON</strong>, root prior blend 0.50, value 0.0,
+      belief OFF, adaptive ISMCTS → expectimax fallback. Local logging/mining is
+      available; Kaggle ladder per-game logs are not returned. Snapshot: 2026-08-14.
+    </p>
+  </header>
+
+  <div class="scores">
+    <div class="score ok"><div class="v">600.0</div><div class="l">Current L4 ship · 55491266</div></div>
+    <div class="score info"><div class="v">ON</div><div class="l">RL prior · CABT_AZ_NET default 1</div></div>
+    <div class="score info"><div class="v">LOCAL</div><div class="l">Logs · H2H/verify/mining only</div></div>
+    <div class="score info"><div class="v">PENDING</div><div class="l">Mistake rows · run mine_mistakes.py</div></div>
+    <div class="score info"><div class="v">EARLY</div><div class="l">Train · val stop + gap monitor</div></div>
+    <div class="score info"><div class="v">769.2</div><div class="l">Peak held off-slot · 55299656</div></div>
+    <div class="score info"><div class="v">754.1</div><div class="l">Companion held · 55299335</div></div>
+  </div>
+
+  <div class="toolbar">
+    <button type="button" id="btnLive" class="on">Live path (Full-AZ net ON)</button>
+    <button type="button" id="btnContrast">Contrast Full-AZ vs v5 OFF</button>
+    <span style="color:var(--muted);font-size:0.8rem">Tilted isometric floor · not marketing chrome</span>
+  </div>
+
+  <div class="stage">
+    <div class="floor" id="floor"></div>
+  </div>
+
+  <div class="detail" id="detail">
+    <h2>Select a stage</h2>
+    <p>Click any extruded plate on the floor.</p>
+  </div>
+
+  <p class="note">
+    Open Canvas instead for interactive tables/A-B:
+    <code>Ctrl+Shift+P</code> → <code>View: Open Canvas</code> →
+    <code>az-ismcts-pipeline-dashboard.canvas.tsx</code>.
+    Data: <code>experiments/analysis_cockpit_notes.md</code>. Unknown stays unknown.
+  </p>
+
+  <script>
+    const STAGES = [
+      { id: "deck", title: "Deck", short: "Water Mega", x: 40, y: 40, live: true,
+        does: "Ship deck identical to v7 Water Mega.",
+        quality: "Not this round’s gap", bottleneck: "none",
+        evidence: "fc identical vs v7",
+        liveNote: "On live path", onNote: "Same", offNote: "Same" },
+      { id: "encode", title: "Encode", short: "48-d", x: 210, y: 90, live: true,
+        does: "Observation → 48-d features for priors / MLP.",
+        quality: "Capacity limit if teacher weak", bottleneck: "medium",
+        evidence: "gap_analysis_v5 capacity note",
+        liveNote: "Feeds heuristic; net bypassed", onNote: "Feeds net every expand", offNote: "Heuristic features" },
+      { id: "heuristic", title: "Heuristic", short: "PUCT anchor", x: 390, y: 50, live: true,
+        does: "Ranks candidates (branch 8), PUCT priors, damage probe.",
+        quality: "v7-quality when net off", bottleneck: "none",
+        evidence: "net-off vs v7 N=24: 12–12",
+        liveNote: "50% anchor in root blend", onNote: "Full-AZ root blend", offNote: "Sole prior (v5)" },
+      { id: "belief", title: "Belief", short: "OFF", x: 390, y: 180, live: false, bypass: true,
+        does: "Opponent deck templates. CABT_BELIEF default 0.",
+        quality: "Correctly OFF (v8 poison)", bottleneck: "none",
+        evidence: "v8 belief-on regression",
+        liveNote: "Bypassed", onNote: "OFF", offNote: "OFF" },
+      { id: "ismcts", title: "ISMCTS", short: "Adaptive tree", x: 580, y: 80, live: true,
+        does: "Determinized ISMCTS; min sims 120; expectimax if shallow.",
+        quality: "Keep world model", bottleneck: "low",
+        evidence: "net-off sims mean 955 vs net-on 399 @1.2s",
+        liveNote: "~2.4× sims vs net-on", onNote: "Starved by MLP", offNote: "Full budget" },
+      { id: "net", title: "Net MLP", short: "128/64/48 · ON", x: 580, y: 220, live: true,
+        does: "Root policy prior only; value blend is 0.0.",
+        quality: "Promising locally", bottleneck: "high",
+        evidence: "Full-AZ vs net-off N=72: 42–30 (58.3%)",
+        liveNote: "ON — root scope", onNote: "55491266 L4", offNote: "v5 baseline" },
+      { id: "logging", title: "Local logs", short: "H2H + diag", x: 390, y: 320, live: true,
+        does: "Collects local verify/H2H traces and mistake rows.",
+        quality: "Honest boundary: no remote ladder replay", bottleneck: "high",
+        evidence: "Kaggle CPU scoring usually omits custom az_diag",
+        liveNote: "Available locally", onNote: "Mine candidate vs teacher", offNote: "No ladder logs" },
+      { id: "train", title: "Mistake train", short: "Val early-stop", x: 780, y: 320, live: true,
+        does: "Mix soft-π teacher rows with mined disagreements.",
+        quality: "Anti-overfit controls implemented; metrics pending run", bottleneck: "medium",
+        evidence: "AdamW + holdout + gap + best checkpoint + rounded JSON",
+        liveNote: "Ready, not run", onNote: "Candidate only", offNote: "Current weights unchanged" },
+      { id: "leaf", title: "Leaf", short: "Eval", x: 780, y: 70, live: true,
+        does: "Leaf / terminal scoring.",
+        quality: "Value head unused", bottleneck: "high",
+        evidence: "v_corr=0.584; prior value test lost 15–25",
+        liveNote: "Heuristic leaf; value 0.0", onNote: "Value gated off", offNote: "Heuristic" },
+      { id: "expectimax", title: "Expectimax", short: "Fallback", x: 780, y: 200, live: true,
+        does: "If ISMCTS None (sims < 120), v3 expectimax then heur.",
+        quality: "Reliable safety net", bottleneck: "low",
+        evidence: "verify @1.2s: expx 54/175 (31%)",
+        liveNote: "When tree shallow", onNote: "More pressure", offNote: "Less fallback" },
+      { id: "action", title: "Action", short: "Choose", x: 960, y: 120, live: true,
+        does: "Root best child or fallback choice → engine.",
+        quality: "0 INVALID in A/Bs", bottleneck: "none",
+        evidence: "verify + H2H 0 INVALID",
+        liveNote: "Live ship", onNote: "Weaker tree", offNote: "v7-parity local" },
+      { id: "ladder", title: "Ladder", short: "publicScore", x: 1120, y: 160, live: true,
+        does: "Kaggle skill; 2 actives; displayed ≈ best of actives.",
+        quality: "Noise ±70–150", bottleneck: "high",
+        evidence: "574.6 / 454.5 actives; 769.2 peak held off-slot",
+        liveNote: "Displayed 582.1 fresh", onNote: "55490379", offNote: "448.4 aged" },
+    ];
+
+    const WIRES_LIVE = [
+      [40+150, 40+39, 210, 90+39],
+      [210+150, 90+39, 390, 50+39],
+      [210+150, 90+39, 390, 180+39, true],
+      [390+150, 50+39, 580, 80+39],
+      [390+150, 180+39, 580, 80+39, true],
+      [580+150, 80+39, 780, 70+39],
+      [580+150, 80+39, 780, 200+39, true],
+      [580+75, 220, 780, 70+39, true],
+      [780+150, 70+39, 960, 120+39],
+      [780+150, 200+39, 960, 120+39, true],
+      [960+150, 120+39, 1120, 160+39],
+    ];
+    const WIRES_CONTRAST = [
+      [40+150, 40+39, 210, 90+39],
+      [210+150, 90+39, 390, 50+39],
+      [390+150, 50+39, 580, 80+39],
+      [580+150, 80+39, 780, 70+39],
+      [580+150, 220+39, 780, 70+39],
+      [580+150, 80+39, 780, 200+39, true],
+      [780+150, 70+39, 960, 120+39],
+      [780+150, 200+39, 960, 120+39, true],
+      [960+150, 120+39, 1120, 160+39],
+    ];
+
+    let mode = "live";
+    let selected = "net";
+    const floor = document.getElementById("floor");
+    const detail = document.getElementById("detail");
+
+    function renderWires() {
+      floor.querySelectorAll(".wire").forEach((w) => w.remove());
+      const wires = mode === "live" ? WIRES_LIVE : WIRES_CONTRAST;
+      for (const [x1, y1, x2, y2, dashed] of wires) {
+        const el = document.createElement("div");
+        el.className = "wire" + (dashed ? " dashed" : "");
+        const dx = x2 - x1, dy = y2 - y1;
+        const len = Math.hypot(dx, dy);
+        const ang = Math.atan2(dy, dx) * 180 / Math.PI;
+        el.style.left = x1 + "px";
+        el.style.top = y1 + "px";
+        el.style.width = len + "px";
+        el.style.transform = "rotate(" + ang + "deg)";
+        floor.appendChild(el);
+      }
+    }
+
+    function showDetail(id) {
+      selected = id;
+      const s = STAGES.find((x) => x.id === id);
+      detail.innerHTML =
+        "<h2>" + s.title + " · " + s.short + "</h2>" +
+        "<p><strong>Does:</strong> " + s.does + "</p>" +
+        "<p><strong>Quality:</strong> " + s.quality + "</p>" +
+        "<p><strong>Bottleneck:</strong> " + s.bottleneck + "</p>" +
+        "<p><strong>Evidence:</strong> " + s.evidence + "</p>" +
+        "<p class='meta'>Live: " + s.liveNote + " · Net-ON: " + s.onNote + " · Net-OFF: " + s.offNote + "</p>";
+      floor.querySelectorAll(".node").forEach((n) => {
+        n.classList.toggle("selected", n.dataset.id === id);
+      });
+    }
+
+    function renderNodes() {
+      floor.querySelectorAll(".node").forEach((n) => n.remove());
+      for (const s of STAGES) {
+        const n = document.createElement("div");
+        n.className = "node";
+        n.dataset.id = s.id;
+        if (s.live) n.classList.add("live");
+        if (mode === "live" && s.id === "belief") n.classList.add("bypass");
+        if (s.harm && mode === "contrast") n.classList.add("harm");
+        n.style.left = s.x + "px";
+        n.style.top = s.y + "px";
+        n.innerHTML = "<div class='face'><div class='label'>" + s.title + "</div><div class='sub'>" + s.short + "</div></div><div class='side'></div>";
+        n.onclick = () => showDetail(s.id);
+        floor.appendChild(n);
+      }
+      renderWires();
+      showDetail(selected);
+    }
+
+    document.getElementById("btnLive").onclick = () => {
+      mode = "live";
+      document.getElementById("btnLive").classList.add("on");
+      document.getElementById("btnContrast").classList.remove("on");
+      renderNodes();
+    };
+    document.getElementById("btnContrast").onclick = () => {
+      mode = "contrast";
+      document.getElementById("btnContrast").classList.add("on");
+      document.getElementById("btnLive").classList.remove("on");
+      renderNodes();
+    };
+
+    renderNodes();
+  </script>
+</body>
+</html>

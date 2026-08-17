@@ -1,0 +1,49 @@
+﻿    9 Boomerang Energy                           t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Boomerang Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+If this card is discarded by an effect of an attack used by the Pokémon this card is attached to, attach this card from your discard pile to that Po
+   10 Neo Upper Energy                           t=6 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Neo Upper Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+If this card is attached to a Stage 2 Pokémon, this card provides every type of Energy but provides only 2 Energy at a time.
+   11 Mist Energy                                t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Mist Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+Prevent all effects of attacks used by your opponent’s Pokémon done to the Pokémon this card is attached to. (Existing effects are not removed. Dama
+   12 Legacy Energy                              t=6 hp=  0 rt=0 et=10 wk=None evo<-None [ACESPEC]
+        SKILL Legacy Energy: As long as this card is attached to a Pokémon, it provides every type of Energy but provides only 1 Energy at a time.
+
+If the Pokémon this card is attached to is Knocked Out by damage from an attack from your opponent’s 
+   13 Enriching Energy                           t=6 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Enriching Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+When you attach this card from your hand to a Pokémon, draw 4 cards.
+   14 Spiky Energy                               t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Spiky Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+If the Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Pokémon is Knoc
+   15 Team Rocket's Energy                       t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket's Energy: This card can only be attached to a Team Rocket’s Pokémon. If this card is attached to anything other than a Team Rocket’s Pokémon, discard this card.
+
+As long as this card is attached to a Pokémon, it provides 2 in any 
+   16 Prism Energy                               t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Prism Energy: As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+If this card is attached to a Basic Pokémon, this card provides every type of Energy but provides only 1 Energy at a time.
+   17 Ignition Energy                            t=6 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Ignition Energy: If this card is attached to 1 of your Pokémon, discard it at the end of your turn.
+
+As long as this card is attached to a Pokémon, it provides {C} Energy.
+
+If this card is attached to an Evolution Pokémon, it provides {C
+   18 Grow Grass Energy                          t=6 hp=  0 rt=0 et=1 wk=None evo<-None []
+        SKILL Grow Grass Energy: As long as this card is attached to a Pokémon, it provides {G} Energy.
+The {G} Pokémon this card is attached to gets +20 HP.
+   19 Telepath Psychic Energy                    t=6 hp=  0 rt=0 et=5 wk=None evo<-None []
+        SKILL Telepath Psychic Energy: As long as this card is attached to a Pokémon, it provides {P} Energy.
+When you attach this card from your hand to a {P} Pokémon, search your deck for up to 2 Basic {P} Pokémon and put them onto your Bench. Then, shuffle
+   20 Rock Fighting Energy                       t=6 hp=  0 rt=0 et=6 wk=None evo<-None []
+        SKILL Rock Fighting Energy: As long as this card is attached to a Pokémon, it provides {F} Energy.
+Prevent all effects of attacks used by your opponent’s Pokémon done to the {F} Pokémon this card is attached to. (Existing effects are not removed. D
+
+(12 cards)

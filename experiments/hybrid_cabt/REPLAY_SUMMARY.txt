@@ -1,0 +1,5 @@
+our_gameplay_files=28 games_with_rows=28 transitions=3745
+results={'loss': 2010, 'win': 1735} contexts={'IS_FIRST': 95, 'TO_HAND': 159, 'MAIN': 1568, 'EFFECT': 1268, 'DISCARD': 69, 'LOOKING': 352, 'SWITCH': 66, '3': 28, '8': 71, '38': 18, '2': 45, '34': 6} chosen={'NUMBER': 32, 'CARD': 746, 'PLAY': 312, 'ATTACK': 208, 'EVOLVE': 47, 'ABILITY': 14, 'END': 53, 'ATTACH': 128, 'RETREAT': 27, 'TYPE_0': 4}
+attack_available=1295 taken=208 declined=1087 ko_after_attack=0
+top10_gameplay_files=86 top10_decisions=13254
+Note: paired list-shaped JSON files are excluded; visualize payloads are excluded for information safety.

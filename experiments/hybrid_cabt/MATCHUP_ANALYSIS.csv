@@ -1,0 +1,10 @@
+archetype,games,usage_share,usage_pct,score_rate,score_pct,wilson_low,wilson_high,source,status
+alakazam_dunsparce,2244,0.189559,18.9559,0.513369,51.3369,0.492683,0.534009,meta_snapshot,descriptive
+lucario,2223,0.187785,18.7785,0.424426,42.4426,0.404028,0.445086,meta_snapshot,descriptive
+hop_trevenant,2074,0.175199,17.5199,0.454677,45.4677,0.433350,0.476171,meta_snapshot,descriptive
+archaludon,1725,0.145717,14.5717,0.622029,62.2029,0.598900,0.644616,meta_snapshot,descriptive
+starmie,1640,0.138537,13.8537,0.518902,51.8902,0.494704,0.543012,meta_snapshot,descriptive
+dragapult,865,0.073070,7.3070,0.491329,49.1329,0.458126,0.524610,meta_snapshot,descriptive
+iono_kilowattrel,152,0.012840,1.2840,0.348684,34.8684,0.277500,0.427329,meta_snapshot,descriptive
+team_rocket_spidops,145,0.012249,1.2249,0.641379,64.1379,0.560595,0.714866,meta_snapshot,descriptive
+festival_thwackey,137,0.011573,1.1573,0.459854,45.9854,0.378631,0.543267,meta_snapshot,descriptive

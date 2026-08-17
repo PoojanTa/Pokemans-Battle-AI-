@@ -1,0 +1,4 @@
+W/D/L 10/0/10
+loss chosen_types: {}
+loss END-when-ATTACK (sum): 0
+Insight: if END-when-ATTACK > 0, raise ATTACK vs END in MAIN heuristic / search candidates; if PLAY dominates losses, tighten play score thresholds.

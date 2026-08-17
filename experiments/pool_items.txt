@@ -1,0 +1,186 @@
+﻿ 1077 Roto-Stick                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Roto-Stick: Look at the top 4 cards of your deck. You may reveal any number of Supporter cards you find there and put them into your hand. Shuffle the other cards back into your deck.
+ 1078 Hole-Digging Shovel                        t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Hole-Digging Shovel: Discard the top 2 cards of your deck.
+ 1079 Rare Candy                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Rare Candy: Choose 1 of your Basic Pokémon in play. If you have a Stage 2 card in your hand that evolves from that Pokémon, put that card onto the Basic Pokémon to evolve it, skipping the Stage 1. You can’t use this card during your
+ 1080 Unfair Stamp                               t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Unfair Stamp: You can use this card only if any of your Pokémon were Knocked Out during your opponent’s last turn.
+
+Each player shuffles their hand into their deck. Then, you draw 5 cards, and your opponent draws 2 cards.
+ 1081 Enhanced Hammer                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Enhanced Hammer: Discard a Special Energy from 1 of your opponent’s Pokémon.
+ 1082 Hyper Aroma                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Hyper Aroma: Search your deck for up to 3 Stage 1 Pokémon, reveal them, and put them into your hand. Then, shuffle your deck.
+ 1083 Love Ball                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Love Ball: Search your deck for a Pokémon with the same name as 1 of your opponent’s Pokémon in play, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1084 Boxed Order                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Boxed Order: Search your deck for up to 2 Item cards, reveal them, and put them into your hand. Then, shuffle your deck. Your turn ends.
+ 1085 Awakening Drum                             t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Awakening Drum: Draw a card for each of your Ancient Pokémon in play.
+ 1086 Buddy-Buddy Poffin                         t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Buddy-Buddy Poffin: Search your deck for up to 2 Basic Pokémon with 70 HP or less and put them onto your Bench. Then, shuffle your deck.
+ 1087 Hand Trimmer                               t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Hand Trimmer: Each player discards cards from their hand until they have 5 cards in their hand. Your opponent discards first. (If a player has 5 or fewer cards in their hand, they do not discard.)
+ 1088 Prime Catcher                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Prime Catcher: Switch in 1 of your opponent’s Benched Pokémon to the Active Spot. If you do, switch your Active Pokémon with 1 of your Benched Pokémon.
+ 1089 Reboot Pod                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Reboot Pod: Attach a Basic Energy card from your discard pile to each of your Future Pokémon.
+ 1090 Ogre’s Mask                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Ogre’s Mask: Choose a Pokémon {ex} in your discard pile that has “Ogerpon” in its name, and switch it with 1 of your Pokémon {ex} in play that has “Ogerpon” in its name. Any attached cards, damage counters, Special Conditions, turns 
+ 1091 Accompanying Flute                         t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Accompanying Flute: Reveal the top 5 cards of your opponent’s deck. You may choose any number of Basic Pokémon you find there and put those Pokémon onto their Bench. Your opponent shuffles the other cards back into their deck.
+ 1092 Secret Box                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Secret Box: You can use this card only if you discard 3 other cards from your hand.
+
+Search your deck for an Item card, a Pokémon Tool card, a Supporter card, and a Stadium card, reveal them, and put them into your hand. Then, shuff
+ 1093 Scoop Up Cyclone                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Scoop Up Cyclone: Put 1 of your Pokémon and all attached cards into your hand.
+ 1094 Bug Catching Set                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Bug Catching Set: Look at the top 7 cards of your deck. You may reveal up to 2 in any combination of {G} Pokémon and Basic {G} Energy cards you find there and put them into your hand. Shuffle the other cards back into your deck.
+ 1095 Dangerous Laser                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Dangerous Laser: Your opponent’s Active Pokémon is now Burned and Confused.
+ 1096 Poké Vital A                               t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Poké Vital A: Heal 150 damage from 1 of your Pokémon.
+
+This card can’t be put into your hand or deck from the discard pile.
+ 1097 Night Stretcher                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Night Stretcher: Put a Pokémon or a Basic Energy card from your discard pile into your hand.
+ 1098 Glass Trumpet                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Glass Trumpet: You can use this card only if you have any Tera Pokémon in play.
+
+Choose up to 2 of your Benched {C} Pokémon and attach a Basic Energy card from your discard pile to each of them.
+ 1099 Antique Root Fossil                        t=1 hp= 60 rt=0 et=0 wk=None evo<-None [basic]
+        SKILL Primal Root: As long as this Pokémon is in the Active Spot, attacks used by your opponent’s Basic Pokémon cost {C} more.
+        SKILL Antique Root Fossil: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be affected by any Special Conditions and can’t retreat.
+
+At any time during your turn, you may discard this card from play.
+ 1100 Energy Search Pro                          t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Energy Search Pro: Search your deck for any number of Basic Energy cards of different types, reveal them, and put them into your hand. Then, shuffle your deck.
+ 1101 Call Bell                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Call Bell: You can use this card only if you go second, and only during your first turn.
+
+Search your deck for a Supporter card, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1102 Dusk Ball                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Dusk Ball: Look at the bottom 7 cards of your deck. You may reveal a Pokémon you find there and put it into your hand. Shuffle the other cards back into your deck.
+ 1103 Meddling Memo                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Meddling Memo: Your opponent counts the cards in their hand, shuffles those cards, and puts them on the bottom of their deck. If they do, they draw that many cards.
+ 1104 Megaton Blower                             t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Megaton Blower: Discard all Pokémon Tools and Special Energy from all of your opponent’s Pokémon, and discard a Stadium in play.
+ 1105 Dragon Elixir                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Dragon Elixir: Heal 60 damage from your Active {N} Pokémon.
+ 1106 Deduction Kit                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Deduction Kit: Look at the top 3 cards of your deck and put them back in any order, or shuffle them and put them on the bottom of your deck.
+ 1107 Scramble Switch                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Scramble Switch: Switch your Active Pokémon with 1 of your Benched Pokémon. If you do, you may move any amount of Energy from the Pokémon you moved to your Bench to the new Active Pokémon.
+ 1108 Chill Teaser Toy                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Chill Teaser Toy: You can use this card only if you go second, and only during your first turn.
+Put an Energy attached to 1 of your opponent’s Pokémon into their hand.
+ 1109 Miracle Headset                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Miracle Headset: Put up to 2 Supporter cards from your discard pile into your hand.
+ 1110 Max Rod                                    t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Max Rod: Put up to 5 in any combination of Pokémon and Basic Energy cards from your discard pile into your hand.
+ 1111 Treasure Tracker                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Treasure Tracker: Search your deck for up to 5 Pokémon Tool cards, reveal them, and put them into your hand. Then, shuffle your deck.
+ 1112 Super Potion                               t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Super Potion: Heal 60 damage from 1 of your Pokémon. If you healed any damage in this way, discard an Energy from that Pokémon.
+ 1113 N’s PP Up                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL N’s PP Up: Attach a Basic Energy card from your discard pile to 1 of your Benched N’s Pokémon.
+ 1114 Redeemable Ticket                          t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Redeemable Ticket: Count your Prize cards, shuffle them, and put them on the bottom of your deck. Then, take that many cards from the top of your deck and put them face down as your Prize cards.
+ 1115 Hop’s Bag                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Hop’s Bag: Search your deck for up to 2 Basic Hop’s Pokémon and put them onto your Bench. Then, shuffle your deck.
+ 1116 Energy Switch                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Switch: Move a Basic Energy from 1 of your Pokémon to another of your Pokémon.
+ 1117 Potion                                     t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Potion: Heal 30 damage from 1 of your Pokémon.
+ 1118 Energy Retrieval                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Retrieval: Put up to 2 Basic Energy cards from your discard pile into your hand.
+ 1119 Energy Search                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Search: Search your deck for a Basic Energy card, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1120 Crushing Hammer                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Crushing Hammer: Flip a coin. If heads, discard an Energy from 1 of your opponent’s Pokémon.
+ 1121 Ultra Ball                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Ultra Ball: You can use this card only if you discard 2 other cards from your hand.
+
+Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1122 Pokégear 3.0                               t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Pokégear 3.0: Look at the top 7 cards of your deck. You may reveal a Supporter card you find there and put it into your hand. Shuffle the other cards back into your deck.
+ 1123 Switch                                     t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Switch: Switch your Active Pokémon with 1 of your Benched Pokémon.
+ 1124 Pokémon Catcher                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Pokémon Catcher: Flip a coin. If heads, switch in 1 of your opponent’s Benched Pokémon to the Active Spot.
+ 1125 Master Ball                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Master Ball: Search your deck for a Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1126 Precious Trolley                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Precious Trolley: Search your deck for any number of Basic Pokémon and put them onto your Bench. Then, shuffle your deck.
+ 1127 Tera Orb                                   t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Tera Orb: Search your deck for a Tera Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1128 Brilliant Blender                          t=1 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Brilliant Blender: Search your deck for up to 5 cards and discard them. Then, shuffle your deck.
+ 1129 Sacred Ash                                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Sacred Ash: Shuffle up to 5 Pokémon from your discard pile into your deck.
+ 1130 Arven's Sandwich                           t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Arven's Sandwich: Heal 30 damage from your Active Pokémon. If that Pokémon is an Arven’s Pokémon, heal 100 damage from it instead.
+ 1131 Team Rocket's Bother-Bot                   t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket's Bother-Bot: Turn 1 of your opponent’s face-down Prize cards face up and choose a random card from your opponent’s hand. Your opponent reveals that card. You may have your opponent switch those cards. (That Prize card remains face up
+ 1132 Team Rocket's Great Ball                   t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket's Great Ball: Search your deck for a Trainer card, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1133 Team Rocket's Venture Bomb                 t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket's Venture Bomb: Flip a coin. If heads, put 2 damage counters on 1 of your opponent’s Pokémon. If tails, put 2 damage counters on your Active Pokémon.
+ 1134 Team Rocket's Transceiver                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket's Transceiver: Search your deck for a Supporter card that has “Team Rocket” in its name, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1135 Energy Coin                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Coin: Flip 2 coins. If both of them are heads, search your deck for a Basic Energy card and attach it to 1 of your Pokémon. Then, shuffle your deck.
+ 1136 Antique Cover Fossil                       t=1 hp= 60 rt=0 et=0 wk=None evo<-None [basic]
+        SKILL  Protective Cover: Prevent all effects of attacks used by your opponent’s Pokémon done to this Pokémon. (Damage is not an effect.)
+        SKILL Antique Cover Fossil: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be affected by any Special Conditions and can’t retreat.
+
+At any time during your turn, you may discard this card from play.
+ 1137 Tool Scrapper                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Tool Scrapper: Choose up to 2 Pokémon Tools attached to Pokémon (yours or your opponent’s) and discard them.
+ 1138 Antique Plume Fossil                       t=1 hp= 60 rt=0 et=0 wk=None evo<-None [basic]
+        SKILL  Plume Protection: As long as this Pokémon is on your Bench, prevent all damage done to this Pokémon by attacks from your opponent’s Pokémon.
+        SKILL Antique Plume Fossil: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be affected by any Special Conditions and can’t retreat.
+
+At any time during your turn, you may discard this card from play.
+ 1139 Energy Recycler                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Recycler: Shuffle up to 5 Basic Energy cards from your discard pile into your deck.
+ 1140 Iron Defender                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Iron Defender: During your opponent’s next turn, all of your {M} Pokémon take 30 less damage from attacks from your opponent’s Pokémon (after applying Weakness and Resistance). (This includes new Pokémon that come into play.)
+ 1141 Premium Power Pro                          t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Premium Power Pro: During this turn, attacks used by your {F} Pokémon do 30 more damage to your opponent’s Active Pokémon (before applying Weakness and Resistance).
+ 1142 Fighting Gong                              t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Fighting Gong: Search your deck for a Basic {F} Energy card or a Basic {F} Pokémon, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1143 Repel                                      t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Repel: Switch out your opponent’s Active Pokémon to the Bench. (Your opponent chooses the new Active Pokémon.)
+ 1144 Strange Timepiece                          t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Strange Timepiece: Devolve 1 of your evolved {P} Pokémon by putting any number of Evolution cards on it into your hand. (That Pokémon can’t evolve this turn.)
+ 1145 Mega Signal                                t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Mega Signal: Search your deck for a Mega Evolution Pokémon {ex}, reveal it, and put it into your hand. Then, shuffle your deck.
+ 1146 Wondrous Patch                             t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Wondrous Patch: Attach a Basic {P} Energy card from your discard pile to 1 of your Benched {P} Pokémon.
+ 1147 Jumbo Ice Cream                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Jumbo Ice Cream: Heal 80 damage from your Active Pokémon that has 3 or more Energy attached.
+ 1148 Blowtorch                                  t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Blowtorch: You can use this card only if you discard a Basic {R} Energy card from your hand.
+
+Discard a Pokémon Tool or Special Energy card from 1 of your opponent’s Pokémon, or discard a Stadium in play.
+ 1149 Energy Swatter                             t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Energy Swatter: Your opponent reveals their hand, and you choose an Energy card you find there and put it on the bottom of their deck.
+ 1150 Antique Jaw Fossil                         t=1 hp= 60 rt=0 et=0 wk=None evo<-None [basic]
+        SKILL  Intimidating Jaw: As long as this Pokémon is in the Active Spot, attacks used by your opponent’s Active Pokémon do 30 less damage (before applying Weakness and Resistance).
+        SKILL Antique Jaw Fossil: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be affected by any Special Conditions and can’t retreat.
+
+At any time during your turn, you may discard this card from play.
+ 1151 Antique Sail Fossil                        t=1 hp= 60 rt=0 et=0 wk=None evo<-None [basic]
+        SKILL  Protective Sail: Whenever your opponent plays a Supporter card from their hand, prevent all effects of that card done to this Pokémon.
+        SKILL Antique Sail Fossil: Play this card as if it were a 60-HP Basic {C} Pokémon. This card can’t be affected by any Special Conditions and can’t retreat.
+
+At any time during your turn, you may discard this card from play.
+ 1152 Poké Pad                                   t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Poké Pad: Search your deck for a Pokémon that doesn’t have a Rule Box, reveal it, and put it into your hand. Then, shuffle your deck. (Pokémon {ex}, Pokémon {V}, etc. have Rule Boxes.)
+ 1153 Lumiose Galette                            t=1 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Lumiose Galette: Heal 20 damage and remove a Special Condition from your Active Pokémon.
+
+(77 cards)

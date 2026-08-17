@@ -1,0 +1,4 @@
+candidate,comparison,observed_regression,likely_mechanism,evidence,action
+v7_eval_balanced,agents/v7,0 pp in N=40 H2H,"Evaluator changes did not produce a measurable paired edge; panel was mixed and netoff exposed weakness.","20-20, zero invalid/errors; panel 7-5 Grimm, 8-4 Tusk, 4-8 netoff","Do not promote; retain as research artifact"
+v7_beam10,agents/v7,-5 pp candidate win rate in N=40 H2H,"Wider/deeper expansion spent budget on extra branches without a demonstrated value improvement.","19-21, zero invalid/errors, 368.5 seconds","Reject beam preset; keep baseline search budget"
+v7_eval_balanced,agents/az_netoff,-33.3 pp in N=12 panel,"Opponent-specific result is noisy but indicates evaluator emphasis is not robust across the stronger net-off panel.","4-8, zero invalid/errors","No adoption claim; require broader panel before revisiting"

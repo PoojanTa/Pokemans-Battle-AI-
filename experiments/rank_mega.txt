@@ -1,0 +1,60 @@
+﻿  904 Mega Dragonite ex                  hp=370 rt=2 typ=N  [2M   ] evo<-Dragonair          | Ryuno Glide             330 dmg / 3 (WLL) dpe=110.0
+        Discard 2 Energy from this Pokémon.
+  932 Mega Emboar ex                     hp=380 rt=4 typ=R  [2M   ] evo<-Pignite            | Crimson Blast           320 dmg / 3 (RR-) dpe=106.7
+        This Pokémon also does 60 damage to itself.
+  754 Mega Latias ex                     hp=280 rt=1 typ=N  [BM   ] evo<-None               | Illusory Impulse        300 dmg / 3 (RP-) dpe=100.0
+        Discard all Energy from this Pokémon.
+  662 Mega Camerupt ex                   hp=340 rt=4 typ=R  [1M   ] evo<-Numel              | Volcanic Meteor         280 dmg / 4 (R---) dpe= 70.0
+        Discard 2 Energy from this Pokémon.
+  678 Mega Lucario ex                    hp=340 rt=2 typ=F  [1M   ] evo<-Riolu              | Mega Brave              270 dmg / 2 (FF) dpe=135.0
+        During your next turn, this Pokémon can’t use Mega Brave.
+  695 Mega Mawile ex                     hp=270 rt=2 typ=M  [BM   ] evo<-None               | Huge Bite               260 dmg / 3 (MM-) dpe= 86.7
+        If your opponent’s Active Pokémon already has any damage counters on it, this attack’s base damage is 30.
+  652 Mega Venusaur ex                   hp=380 rt=4 typ=G  [2M   ] evo<-Ivysaur            | Jungle Dump             240 dmg / 4 (GGGG) dpe= 60.0
+        Heal 30 damage from this Pokémon.
+  772 Mega Gengar ex                     hp=350 rt=2 typ=D  [2M   ] evo<-Haunter            | Void Gale               230 dmg / 2 (DD) dpe=115.0
+        Move an Energy from this Pokémon to 1 of your Benched Pokémon.
+ 1031 Mega Starmie ex                    hp=330 rt=2 typ=W  [1M   ] evo<-Staryu             | Nebula Beam             210 dmg / 3 (---) dpe= 70.0
+        This attack’s damage isn’t affected by Weakness or Resistance, or by any effects on your opponent’s Active Pokémon.
+  687 Mega Absol ex                      hp=280 rt=2 typ=D  [BM   ] evo<-None               | Claw of Darkness        200 dmg / 3 (DD-) dpe= 66.7
+        Your opponent reveals their hand, and you discard a card you find there.
+  723 Mega Abomasnow ex                  hp=350 rt=4 typ=W  [1M   ] evo<-Snover             | Frost Barrier           200 dmg / 3 (WWW) dpe= 66.7
+        During your opponent’s next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance).
+  737 Mega Manectric ex                  hp=330 rt=0 typ=L  [1M   ] evo<-Electrike          | Riotous Blasting        200 dmg / 3 (LLL) dpe= 66.7
+        You may discard all Energy from this Pokémon and have this attack do 130 more damage.
+  756 Mega Kangaskhan ex                 hp=300 rt=3 typ=-  [BM   ] evo<-None               | Rapid-Fire Combo        200 dmg / 3 (---) dpe= 66.7
+        Flip a coin until you get tails. This attack does 50 more damage for each heads.
+  939 Mega Feraligatr ex                 hp=370 rt=3 typ=W  [2M   ] evo<-Croconaw           | Mortal Crunch           200 dmg / 3 (WW-) dpe= 66.7
+        If your opponent’s Active Pokémon already has any damage counters on it, this attack does 200 more damage.
+ 1056 Mega Zygarde ex                    hp=310 rt=2 typ=F  [BM   ] evo<-None               | Gaia Wave               200 dmg / 3 (FFF) dpe= 66.7
+        During your opponent’s next turn, this Pokémon takes 30 less damage from attacks (after applying Weakness and Resistance).
+  868 Mega Eelektross ex                 hp=350 rt=2 typ=L  [2M   ] evo<-Eelektrik          | Disaster Shock          190 dmg / 3 (LLL) dpe= 63.3
+        You may discard 2 {L} Energy from this Pokémon and make your opponent’s Active Pokémon Paralyzed.
+  781 Mega Heracross ex                  hp=280 rt=2 typ=G  [BM   ] evo<-None               | Mountain Ramming        170 dmg / 3 (GGG) dpe= 56.7
+        Discard the top 2 cards of your opponent’s deck.
+  849 Mega Lopunny ex                    hp=330 rt=1 typ=-  [1M   ] evo<-Buneary            | Spiky Hopper            160 dmg / 2 (--) dpe= 80.0
+        This attack’s damage isn’t affected by any effects on your opponent’s Active Pokémon.
+  896 Mega Scrafty ex                    hp=330 rt=2 typ=D  [1M   ] evo<-Scraggy            | Outlaw Leg              160 dmg / 3 (DD-) dpe= 53.3
+        Discard a random card from your opponent’s hand. Discard the top card of your opponent’s deck.
+  861 Mega Froslass ex                   hp=310 rt=1 typ=W  [1M   ] evo<-Snorunt            | Absolute Snow           150 dmg / 3 (W--) dpe= 50.0
+        Your opponent’s Active Pokémon is now Asleep.
+  828 Mega Sharpedo ex                   hp=330 rt=0 typ=D  [1M   ] evo<-Carvanha           | Hungry Jaws             120 dmg / 2 (DD) dpe= 60.0
+        If this Pokémon has any damage counters on it, this attack does 150 more damage.
+ 1040 Mega Clefable ex                   hp=320 rt=1 typ=P  [1M   ] evo<-Clefairy           | Shooting Moons          120 dmg / 2 (PP) dpe= 60.0
+        You may discard up to 4 Energy cards from your hand, and this attack does 40 more damage for each card you discarded in this way.
+  886 Mega Hawlucha ex                   hp=250 rt=1 typ=F  [BM   ] evo<-None               | Somersault Dive         120 dmg / 3 (FF-) dpe= 40.0
+        If a Stadium is in play, this attack does 140 more damage. Then, discard that Stadium.
+  919 Mega Meganium ex                   hp=360 rt=2 typ=G  [2M   ] evo<-Bayleef            | Giant Bouquet            70 dmg / 3 (---) dpe= 23.3
+        This attack does 50 more damage for each {G} Energy attached to this Pokémon.
+ 1006 Mega Audino ex                     hp=270 rt=1 typ=-  [BM   ] evo<-None               | Ear Force                20 dmg / 3 (---) dpe=  6.7
+        This attack does 80 more damage for each Energy attached to your opponent’s Active Pokémon.
+  747 Mega Gardevoir ex                  hp=360 rt=2 typ=P  [2M   ] evo<-Kirlia             | Overflowing Wishes        0 dmg / 1 (P) dpe=  0.0
+        For each of your Benched Pokémon, search your deck for a Basic {P} Energy card and attach it to that Pokémon. Then, shuffle your deck.
+  766 Mega Diancie ex                    hp=270 rt=1 typ=P  [BM   ] evo<-None               | Garland Ray               0 dmg / 2 (PP) dpe=  0.0
+        Discard up to 2 Energy cards from this Pokémon, and this attack does 120 damage for each card you discarded in this way.
+  790 Mega Charizard X ex                hp=360 rt=2 typ=R  [2M   ] evo<-Charmeleon         | Inferno X                 0 dmg / 2 (RR) dpe=  0.0
+        Discard any amount of {R} Energy from among your Pokémon, and this attack does 90 damage for each card you discarded in this way.
+  928 Mega Charizard Y ex                hp=360 rt=1 typ=R  [2M   ] evo<-Charmeleon         | Explosion Y               0 dmg / 3 (RR-) dpe=  0.0
+        Discard 3 Energy from this Pokémon, and this attack does 280 damage to 1 of your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benched Pokémon.)
+ 1064 Mega Skarmory ex                   hp=260 rt=0 typ=M  [BM   ] evo<-None               | Sonic Ripper              0 dmg / 3 (MM-) dpe=  0.0
+        Shuffle all Energy attached to this Pokémon into your deck, and this attack does 220 damage to 1 of your opponent’s Pokémon. (Don’t apply Weakness and Resistance for Benc

@@ -1,0 +1,56 @@
+﻿ 1154 Team Rocket’s Hypnotizer                   t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Team Rocket’s Hypnotizer: If the Team Rocket’s Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Team Rocket’s Pokémon is Knocked Out), the Attacking Pokémon is now Aslee
+ 1155 Survival Brace                             t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Survival Brace: If the Pokémon this card is attached to has full HP and would be Knocked Out by damage from an attack from your opponent’s Pokémon, it is not Knocked Out, and its remaining HP becomes 10. Then, discard this card.
+ 1156 Lucky Helmet                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Lucky Helmet: If the Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Pokémon is Knocked Out), draw 2 cards.
+ 1157 Rescue Board                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Rescue Board: The Retreat Cost of the Pokémon this card is attached to is {C} less. If that Pokémon’s remaining HP is 30 or less, it has no Retreat Cost.
+ 1158 Maximum Belt                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Maximum Belt: Attacks used by the Pokémon this card is attached to do 50 more damage to your opponent’s Active Pokémon {ex} (before applying Weakness and Resistance).
+ 1159 Hero’s Cape                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Hero’s Cape: The Pokémon this card is attached to gets +100 HP.
+ 1160 Heavy Baton                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Heavy Baton: If the Pokémon this card is attached to has a Retreat Cost of exactly 4, is in the Active Spot, and is Knocked Out by damage from an attack from your opponent’s Pokémon, move up to 3 Basic Energy cards from that Pokémon 
+ 1161 Handheld Fan                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Handheld Fan: If the Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Pokémon is Knocked Out), move an Energy from the Attacking Pokémon to 1 of your opponen
+ 1162 Binding Mochi                              t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Binding Mochi: Attacks used by the Poisoned Pokémon this card is attached to do 40 more damage to your opponent’s Active Pokémon (before applying Weakness and Resistance).
+ 1163 Powerglass                                 t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Powerglass: At the end of your turn (after your attack), if the Pokémon this card is attached to is in the Active Spot, you may attach a Basic Energy card from your discard pile to it.
+ 1164 Payapa Berry                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Payapa Berry: If the Pokémon this card is attached to is damaged by an attack from your opponent’s {P} Pokémon, it takes 60 less damage (after applying Weakness and Resistance), and discard this card.
+ 1165 Sparkling Crystal                          t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Sparkling Crystal: When the Tera Pokémon this card is attached to uses an attack, that attack costs 1 Energy less. (The Energy can be of any type.)
+ 1166 Gravity Gemstone                           t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Gravity Gemstone: As long as the Pokémon this card is attached to is in the Active Spot, the Retreat Cost of both Active Pokémon is {C} more.
+ 1167 Deluxe Bomb                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Deluxe Bomb: If the Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Pokémon is Knocked Out), put 12 damage counters on the Attacking Pokémon. If you placed
+ 1168 Counter Gain                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Counter Gain: If you have more Prize cards remaining than your opponent, attacks used by the Pokémon this card is attached to cost {C} less.
+ 1169 Amulet of Hope                             t=2 hp=  0 rt=0 et=0 wk=None evo<-None [ACESPEC]
+        SKILL Amulet of Hope: If the Pokémon this card is attached to is Knocked Out by damage from an attack from your opponent’s Pokémon, search your deck for up to 3 cards and put them into your hand. Then, shuffle your deck.
+ 1170 Haban Berry                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Haban Berry: If the Pokémon this card is attached to is damaged by an attack from your opponent’s {N} Pokémon, it takes 60 less damage (after applying Weakness and Resistance), and discard this card.
+ 1171 Hop’s Choice Band                          t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Hop’s Choice Band: Attacks used by the Hop’s Pokémon this card is attached to cost {C} less and do 30 more damage to your opponent’s Active Pokémon (before applying Weakness and Resistance).
+ 1172 Lillie’s Pearl                             t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Lillie’s Pearl: If the Lillie’s Pokémon this card is attached to is Knocked Out by damage from an attack from your opponent’s Pokémon, that player takes 1 fewer Prize card.
+ 1173 Cynthia's Power Weight                     t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Cynthia's Power Weight: The Cynthia’s Pokémon this card is attached to gets +70 HP.
+ 1174 Air Balloon                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Air Balloon: The Retreat Cost of the Pokémon this card is attached to is {C}{C} less.
+ 1175 Brave Bangle                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Brave Bangle: If the Pokémon this card is attached to doesn’t have a Rule Box, the attacks it uses do 30 more damage to your opponent’s Active Pokémon {ex} (before applying Weakness and Resistance). (Pokémon {ex}, Pokémon {V}, etc. ha
+ 1176 Punk Helmet                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Punk Helmet: If the {D} Pokémon this card is attached to is in the Active Spot and is damaged by an attack from your opponent’s Pokémon (even if this Pokémon is Knocked Out), place 4 damage counters on the Attacking Pokémon.
+ 1177 Sacred Charm                               t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Sacred Charm: The Pokémon this card is attached to takes 30 less damage from attacks from your opponent’s Pokémon that have an Ability (after applying Weakness and Resistance).
+ 1178 Light Ball                                 t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Light Ball: Attacks used by the Pikachu {ex} this card is attached to do 50 more damage to your opponent’s Active Pokémon {ex} (before applying Weakness and Resistance).
+ 1179 Thick Scale                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Thick Scale: The {N} Pokémon this card is attached to takes 50 less damage from attacks from your opponent’s {G}, {R}, {W}, or {L} Pokémon (after applying Weakness and Resistance).
+ 1180 Core Memory                                t=2 hp=  0 rt=0 et=0 wk=None evo<-None []
+        SKILL Core Memory: The Mega Zygarde {ex} this card is attached to can use the attack on this card. (You still need the necessary Energy to use this attack.)
+
+(27 cards)

@@ -1,0 +1,4 @@
+W/D/L 13/0/11
+loss chosen_types: {'ATTACH': 51, 'PLAY': 32, 'ATTACK': 32, 'END': 21, 'EVOLVE': 9, 'ABILITY': 12}
+loss END-when-ATTACK (sum): 0
+Insight: END-when-ATTACK is not the failure mode vs first. Losses look like prize/board races with heavy ATTACH+PLAY. Naive MAIN priority swaps (attack-before-ability, higher PLAY floor) both regressed in A/B — do not keep.
