@@ -1,0 +1,58 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets / credentials (never commit)
+.env
+.env.*
+!.env.example
+.kaggle/
+**/kaggle.json
+**/access_token
+**/access_token.txt
+**/credentials.json
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build / packaging artifacts
+submission/
+*.tar.gz
+dist/
+build/
+
+# IDE / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local experiment outputs
+runs/
+checkpoints/
+wandb/
+mlruns/
+result.html
+*.log
+logs/
+tmp_*
+tmp_kaggle_logs/
+az_diag.json
+selfplay.parquet
+
+# Oversized local assets (GitHub 100MB file limit)
+Card_ID List_EN.pdf
+Card_ID List_JP.pdf
+
+# Duplicate staging copies
+notebooks/_az_dataset_staging/
+notebooks/_ds_inspect/
